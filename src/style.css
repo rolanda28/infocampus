@@ -1,0 +1,6 @@
+/* Gaya dasar sederhana untuk fokus UI */
+*{ box-sizing:border-box }
+.container{ max-width:1024px; margin:0 auto }
+img{ max-width:100% }
+a{ color:#0b5cff }
+.event-list{ display:flex; flex-direction:column; gap:12px }

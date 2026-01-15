@@ -1,0 +1,167 @@
+[
+    {
+        "id": "evt-001",
+        "title": "Seminar Kecerdasan Buatan",
+        "date": "2025-12-15",
+        "time": "09:00",
+        "location": "Aula Teknik",
+        "category": "Seminar",
+        "organizer": "Fakultas Informatika",
+        "description": "Seminar tentang perkembangan AI dan aplikasinya di industri.",
+        "poster": "/src/assets/images/ai-seminar.jpg"
+    },
+    {
+        "id": "evt-002",
+        "title": "Pameran & Job Fair Magang",
+        "date": "2025-12-22",
+        "time": "10:00",
+        "location": "Lapangan Parkir Utama",
+        "category": "Magang",
+        "organizer": "Biro Karir",
+        "description": "Bertemu perusahaan-perusahaan yang membuka program magang.",
+        "poster": "/src/assets/images/job-fair.jpeg"
+    },
+    {
+        "id": "evt-003",
+        "title": "Workshop UI/UX Dasar",
+        "date": "2025-12-28",
+        "time": "13:00",
+        "location": "Lab Multimedia",
+        "category": "Workshop",
+        "organizer": "UKM Desain",
+        "description": "Belajar dasar-dasar prototyping dan user testing untuk pemula.",
+        "poster": "/src/assets/images/uiux-workshop.webp"
+    },
+    {
+        "id": "evt-004",
+        "title": "Lomba Hackathon Nasional 2026",
+        "date": "2026-01-10",
+        "time": "08:00",
+        "location": "Gedung Inovasi",
+        "category": "Lomba",
+        "organizer": "HMIF & Sponsor Tech",
+        "description": "Kompetisi pemrograman 48 jam dengan hadiah total 50 juta rupiah.",
+        "poster": "/src/assets/images/hackathon.webp"
+    },
+    {
+        "id": "evt-005",
+        "title": "Workshop Cloud Computing AWS",
+        "date": "2026-01-15",
+        "time": "14:00",
+        "location": "Lab Jaringan",
+        "category": "Workshop",
+        "organizer": "AWS Academy",
+        "description": "Hands-on workshop deployment aplikasi menggunakan AWS EC2 dan S3.",
+        "poster": "/src/assets/images/aws-workshop.webp"
+    },
+    {
+        "id": "evt-006",
+        "title": "Seminar Cyber Security",
+        "date": "2026-01-20",
+        "time": "10:00",
+        "location": "Auditorium Utama",
+        "category": "Seminar",
+        "organizer": "Fakultas Keamanan Siber",
+        "description": "Membahas tren serangan siber terkini dan strategi pertahanannya.",
+        "poster": "/src/assets/images/cyber-security.webp"
+    },
+    {
+        "id": "evt-007",
+        "title": "Program Magang Google Indonesia",
+        "date": "2026-01-25",
+        "time": "13:00",
+        "location": "Ruang Seminar B",
+        "category": "Magang",
+        "organizer": "Google & Career Center",
+        "description": "Sesi informasi dan seleksi awal program magang di Google Indonesia.",
+        "poster": "/src/assets/images/google-internship.webp"
+    },
+    {
+        "id": "evt-008",
+        "title": "Lomba Business Plan Competition",
+        "date": "2026-02-01",
+        "time": "09:00",
+        "location": "Fakultas Ekonomi",
+        "category": "Lomba",
+        "organizer": "Incubator Bisnis Kampus",
+        "description": "Kompetisi rencana bisnis untuk startup mahasiswa dengan mentoring gratis.",
+        "poster": "/src/assets/images/business-plan.webp"
+    },
+    {
+        "id": "evt-009",
+        "title": "Workshop Mobile App Development",
+        "date": "2026-02-05",
+        "time": "13:00",
+        "location": "Lab Mobile",
+        "category": "Workshop",
+        "organizer": "Google Developer Student Club",
+        "description": "Belajar membuat aplikasi mobile dengan Flutter untuk iOS dan Android.",
+        "poster": "/src/assets/images/mobile-dev.webp"
+    },
+    {
+        "id": "evt-010",
+        "title": "Seminar Data Science & Machine Learning",
+        "date": "2026-02-10",
+        "time": "10:00",
+        "location": "Aula Teknik",
+        "category": "Seminar",
+        "organizer": "Data Science Club",
+        "description": "Explore career path sebagai Data Scientist dan tips masuk industri.",
+        "poster": "/src/assets/images/data-science.jpg"
+    },
+    {
+        "id": "evt-011",
+        "title": "Lomba Desain Poster Digital",
+        "date": "2026-02-14",
+        "time": "08:00",
+        "location": "Online (Submit via Portal)",
+        "category": "Lomba",
+        "organizer": "UKM Seni & Desain",
+        "description": "Kompetisi desain poster bertema lingkungan dan sustainability.",
+        "poster": "/src/assets/images/poster-competition.jpg"
+    },
+    {
+        "id": "evt-012",
+        "title": "Career Fair Tech Startup",
+        "date": "2026-02-18",
+        "time": "09:00",
+        "location": "Gedung Convention Center",
+        "category": "Magang",
+        "organizer": "Startup Ecosystem Campus",
+        "description": "Peluang magang dan full-time di 50+ startup teknologi Indonesia.",
+        "poster": "/src/assets/images/startup-fair.jpg"
+    },
+    {
+        "id": "evt-013",
+        "title": "Workshop Git & GitHub Collaboration",
+        "date": "2026-02-22",
+        "time": "14:00",
+        "location": "Lab Pemrograman 1",
+        "category": "Workshop",
+        "organizer": "Tech Community",
+        "description": "Menguasai version control dan kolaborasi tim menggunakan Git.",
+        "poster": "/src/assets/images/git-workshop.jpg"
+    },
+    {
+        "id": "evt-014",
+        "title": "Seminar Blockchain & Web3",
+        "date": "2026-02-28",
+        "time": "13:00",
+        "location": "Auditorium Fakultas",
+        "category": "Seminar",
+        "organizer": "Blockchain Research Lab",
+        "description": "Memahami teknologi blockchain, cryptocurrency, dan masa depan Web3.",
+        "poster": "/src/assets/images/blockchain.jpg"
+    },
+    {
+        "id": "evt-015",
+        "title": "Lomba CTF (Capture The Flag)",
+        "date": "2026-03-05",
+        "time": "10:00",
+        "location": "Online Platform",
+        "category": "Lomba",
+        "organizer": "Security Club",
+        "description": "Kompetisi keamanan siber dengan berbagai challenge hacking etis.",
+        "poster": "/src/assets/images/ctf-competition.jpg"
+    }
+]
